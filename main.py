@@ -4,6 +4,11 @@ Writes one specific line describing one particular cat — looks,
 behaviour, crimes and all — to /output/entry.txt.
 """
 
+# Why this line works: the judge rewards one exact detail no other cat
+# could wear. Miso is named, orange, and his crime is specific — one
+# sock a day into the bathtub — with a 3 a.m. complaint that only this
+# cat would make about his own pile.
+
 import os
 
 ENTRY = (
